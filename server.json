@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.who-will-win/developers",
+  "title": "Who Will Win",
+  "description": "Predictions with reasons and live prices from Kalshi, Polymarket and more for AI agents. Read-only.",
+  "version": "0.1.0",
+  "websiteUrl": "https://developer.who-will-win.com",
+  "repository": {
+    "url": "https://github.com/WhoWillWinLLC/who-will-win-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://developer.who-will-win.com/assets/mcp-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://developer.who-will-win.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <API key> from developer.who-will-win.com/console/keys. Leave it out to sign in with your Who Will Win account (OAuth).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
