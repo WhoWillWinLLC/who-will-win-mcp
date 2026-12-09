@@ -3,7 +3,7 @@
   "name": "com.who-will-win/developers",
   "title": "Who Will Win",
   "description": "Predictions with reasons and live prices from Kalshi, Polymarket and more for AI agents. Read-only.",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "websiteUrl": "https://developer.who-will-win.com",
   "repository": {
     "url": "https://github.com/WhoWillWinLLC/who-will-win-mcp",
