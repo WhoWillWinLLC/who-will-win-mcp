@@ -2,11 +2,25 @@
 
 # Who Will Win MCP server
 
+[![Who Will Win MCP connector](https://glama.ai/mcp/connectors/com.who-will-win/developers/badges/score.svg)](https://glama.ai/mcp/connectors/com.who-will-win/developers)
+
 **Ask your agent who will win.** Predictions with reasons, and live prices from Kalshi, Polymarket, Polymarket US, Crypto.com and Novig, in sports, politics, the economy, crypto, weather and more. One hosted MCP server, 17 tools, every one read-only.
 
 ```
 https://developer.who-will-win.com/mcp
 ```
+
+## Why agents use it
+
+- **Every venue in one answer.** The same game or question on Kalshi, Polymarket, Polymarket US, Crypto.com and Novig, side by side, so your agent finds the best price without five integrations.
+- **A pick with its reasons, not just a price.** Confidence, a fair probability, the reasons, the cautions and dated news behind every call.
+- **A track record you can check.** `get_track_record` and `list_results` show how past calls turned out, by confidence, with the price at the time.
+- **Build for free first.** A test key returns sample data, 100 requests a day, before you connect a card.
+- **It can't trade.** Every tool only reads: no orders, no money moves.
+
+## Try it before you connect
+
+Open the [Glama listing](https://glama.ai/mcp/connectors/com.who-will-win/developers) to browse every tool, see its quality score, and test the server in your browser with the [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Connect in a minute
 
